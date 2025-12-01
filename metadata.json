@@ -1,0 +1,5 @@
+{
+  "name": "pdf",
+  "description": "Visor de PDF inteligente con chat de IA integrado para analizar y resumir documentos al instante.",
+  "requestFramePermissions": []
+}
